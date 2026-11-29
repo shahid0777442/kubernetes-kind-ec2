@@ -94,8 +94,5 @@ kind delete cluster --name devops-cluster
 - Install an ingress controller
 - Deploy a sample application
 
-## Acknowledgements
-Special thanks to [Miseacademy](https://www.linkedin.com/company/miseacademy/) and [Hafiz Muhammad Umair Munir](https://www.linkedin.com/in/hafiz-muhammad-umair-munir/) for their continued guidance and practical, industry-focused training.
-
 ## Author
 Shahid Latif
